@@ -1,0 +1,13 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: crimeintel
+      POSTGRES_PASSWORD: localdevpassword
+      POSTGRES_DB: crimeintel
+    ports:
+      - "5432:5432"
+    volumes:
+      - crimeintel_pg:/var/lib/postgresql/data
+volumes:
+  crimeintel_pg:
